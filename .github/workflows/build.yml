@@ -13,3 +13,9 @@ jobs:
           project-path: src/Umbraco.Community.BackOfficeOrganiser/Umbraco.Community.BackOfficeOrganiser.csproj
           npm-working-dir: src/Umbraco.Community.BackOfficeOrganiser.Client
           npm-enabled: true
+      - name: Test
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Test@v19
+        with:
+          solution-path: src/Umbraco.Community.BackOfficeOrganiser.sln
+          npm-working-dir: src/Umbraco.Community.BackOfficeOrganiser.Client
+          npm-run-command: test:integration
