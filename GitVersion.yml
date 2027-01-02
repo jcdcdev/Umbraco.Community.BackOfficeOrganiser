@@ -18,6 +18,7 @@ track-merge-message: true
 regex: ""
 source-branches: []
 is-source-branch-for: []
+next-version: 19.0.0
 tracks-release-branches: false
 is-release-branch: false
 is-main-branch: false
@@ -28,6 +29,7 @@ ignore:
   paths: []
 
 strategies:
+  - ConfiguredNextVersion
   - MergeMessage
   - TaggedCommit
   - Fallback

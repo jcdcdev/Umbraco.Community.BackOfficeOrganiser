@@ -43,8 +43,6 @@ Add the following to your `appsettings.json` file
 > This project takes security and support seriously.
 > Please visit the [Security](https://github.com/jcdcdev/Umbraco.Community.BackOfficeOrganiser?tab=security-ov-file) page for more information.
 
-
-
 ## Contributing
 
 Contributions to this package are most welcome! Please visit the [Contributing](https://github.com/jcdcdev/Umbraco.Community.BackOfficeOrganiser/contribute) page.
@@ -54,6 +52,7 @@ Contributions to this package are most welcome! Please visit the [Contributing](
 Thank you to the following projects and individuals for their contributions. High five, you rock! 🤘🦄
 
 - LottePitcher  - [opinionated-package-starter](https://github.com/LottePitcher/opinionated-package-starter)
+- David Monk - [David Monk](https://github.com/david-j-monk)
 
 
 

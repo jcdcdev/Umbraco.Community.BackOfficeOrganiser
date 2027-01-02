@@ -14,19 +14,25 @@ jobs:
     steps:
       - name: Build
         id: build
-        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v18
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Build@v19
         with:
           project-name: Umbraco.Community.BackOfficeOrganiser
           project-path: src/Umbraco.Community.BackOfficeOrganiser/Umbraco.Community.BackOfficeOrganiser.csproj
           npm-working-dir: src/Umbraco.Community.BackOfficeOrganiser.Client
           npm-enabled: true
+      - name: Test
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Test@v19
+        with:
+          solution-path: src/Umbraco.Community.BackOfficeOrganiser.sln
+          npm-working-dir: src/Umbraco.Community.BackOfficeOrganiser.Client
+          npm-run-command: test:integration
       - name: NuGet login (OIDC → temp API key)
         uses: NuGet/login@v1
         id: login
         with:
-          user: ${{ secrets.NUGET_USER }}
+          user: ${{ github.repository_owner }}
       - name: Release
-        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Release@v18
+        uses: jcdcdev/jcdcdev.Umbraco.GitHub.Release@v19
         with:
           artifact-name: ${{ steps.build.outputs.artifact-name }}
           version: ${{ steps.build.outputs.version }}
