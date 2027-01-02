@@ -14,6 +14,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Umbraco.Community.BackOfficeOrganiser", "Umbraco.Community.BackOfficeOrganiser\Umbraco.Community.BackOfficeOrganiser.csproj", "{EC825C30-A30B-4ABF-AD64-FCA92C9EA75C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Umbraco.Community.BackOfficeOrganiser.Tests", "Umbraco.Community.BackOfficeOrganiser.Tests\Umbraco.Community.BackOfficeOrganiser.Tests.csproj", "{7FDD8D19-81BD-4E49-8892-CECDAC889EB5}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -28,6 +30,10 @@ Global
 		{14CEFED5-8663-40B4-AF6C-58AB4CE62C3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{14CEFED5-8663-40B4-AF6C-58AB4CE62C3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{14CEFED5-8663-40B4-AF6C-58AB4CE62C3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7FDD8D19-81BD-4E49-8892-CECDAC889EB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FDD8D19-81BD-4E49-8892-CECDAC889EB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FDD8D19-81BD-4E49-8892-CECDAC889EB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FDD8D19-81BD-4E49-8892-CECDAC889EB5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

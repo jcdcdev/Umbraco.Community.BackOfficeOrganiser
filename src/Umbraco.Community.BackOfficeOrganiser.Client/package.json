@@ -7,11 +7,14 @@
 		"dev": "vite build --watch --emptyOutDir",
 		"build": "tsc && vite build --emptyOutDir",
 		"preview": "vite preview",
-		"generate": "openapi-ts"
+		"generate": "openapi-ts",
+		"pretest:integration": "npm run build",
+		"test:integration": "playwright test --config=playwright.config.ts"
 	},
 	"devDependencies": {
-		"lit": "^3.3.2",
+		"@playwright/test": "^1.66.1",
 		"@umbraco-cms/backoffice": "^17.2.2",
+		"lit": "^3.3.2",
 		"typescript": "^5.9.3",
 		"vite": "^7.3.1"
 	},
